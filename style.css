@@ -367,8 +367,8 @@ section.faleconosco{
     color: #169dbe;
 }
 
-.faleconoscotxt p1{
-    font-size: 1.5rem;
+.faleconoscotxt p{
+    font-size: 1.2rem;
     margin-bottom: 10px;
 }
 
@@ -381,6 +381,23 @@ section.faleconosco{
 }
 
 .faleconoscocontainer img{
+    height: 95px;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.faleconoscocontainerfinal{
+    height: 95px;
+    align-items: center;
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    font-size: 1.2rem;
+}
+
+.faleconoscocontainerfinal img{
     height: 95px;
     align-items: center;
     margin-right: 20px;
@@ -764,7 +781,7 @@ section.cadastrodevoluntarios {
 
     .textobemvindos h1{
         font-size: 2.2rem;
-        padding-top: 10%;
+        padding-top: 20%;
     }
 
     .textobemvindos p{
@@ -778,19 +795,25 @@ section.cadastrodevoluntarios {
         font-size: 20px;
     }
 
-    .comoajudar-container,
-    .comoajudar-containerdoador{
+    .comoajudar-container, .comoajudar-containerdoador{
         flex-direction: column;
         text-align: center;
     }
 
     .faleconoscocontainer{
-        flex-direction: column;
+        position: flex;
         text-align: center;
     }
 
-    .slider{
-        width: 88%;
+    .faleconoscotxt p{
+    font-size: 1rem;
+    }
+
+    .faleconoscocontainerfinal{
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+    position: flex;
+    text-align: center;
     }
 
     .textopixdoações img{
@@ -841,24 +864,29 @@ section.cadastrodevoluntarios {
     }
 
     .textonossoimpacto{
-    display: block;
-    padding: 10px;
+    display: inline-block;
+    padding: 1px 1px;
     text-align: center;
+    justify-content: center;
     gap: 2px;
     } 
 
     .textonossoimpacto h2 {
-    font-size: 2.2rem;
+    font-size: 2.5rem;
     color: #169dbe;
-    padding-top: 10%;
+    padding-top: 10px;
     }
 
     .textonossoimpacto p {
     font-size: 1.3rem;
-    padding: 2% 5%;
     text-align: center;
-    line-height: 45px;
+    line-height: 40px;
     }
+
+    .slide img{
+    width: 350px;
+    margin-left: 8%;
+}
 }
 
 
