@@ -1,50 +1,103 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organização Dog Rescue - Projeto</title>
+
+    <!-- CSS unificado -->
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
 </head>
-<body> 
-    <header>
-            <h1>Quem Somos</h1>
-            <p> Somos uma organização sem fins lucrativos dedicada ao resgate e cuidado de cães abandonados, com o objetivo final de achar novos lares para nossos amiguinhos.</p>
-            
-            <picture>
-            <source media="(max-width: 700px)" srcset="imagens/Foto Quem Somos/Quem Somos Pequena.jpg" type="image/jpg">
-            <source media="(max-width: 1000px)" srcset="imagens/Foto Quem Somos/Quem Somos Média.jpg" type="image/jpg">
-            <img src="imagens/Foto Quem Somos/Quem Somos Grande.jpg" alt="Pequenos Cachorros Abandonados olhando para a câmera">
-       </picture>
+<body>
+  <header id="header">
+    <div class="container-logo">
+      <img src="imagens/Logotipo.svg" alt="Logo da Organização Dog Rescue" class="logo-img">
+      <div class="logo-txt">Organização Dog Rescue</div>
+    </div>
 
-    </header>
-        <main> 
-        <section>
-            <h2>Nosso Impacto</h2>
-            <p>Desde nossa fundação, já resgatamos mais de 500 cães e ajudamos centenas de famílias a encontrar seus novos companheiros.</p>
-            
-            <picture>
-            <source media="(max-width: 700px)" srcset="imagens/Foto Nosso Impacto/Nosso Impacto Pequena.jpg" type="image/jpg">
-            <source media="(max-width: 1000px)" srcset="imagens/Foto Nosso Impacto/Nosso Impacto Média.jpg" type="image/jpg">
-            <img src="imagens/Foto Nosso Impacto/Nosso Impacto Grande.jpg" alt="Família feliz adotando um cachorro">
-           </picture>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projeto.html">Projeto</a></li>
+        <li><a href="cadastro.html">Cadastro de Voluntários</a></li>
+        <li><a href="doacao.html">Doação</a></li>
+      </ul>
+    </nav>
 
-        </section>
+    <button class="button" onclick="animar(); animarmenu()" id="btn-menu">
+      <span class="linha"></span>
+      <span class="linha"></span>
+      <span class="linha"></span>
+    </button>
 
-         <section>
-            <h2>Como Ajudar?</h2>
-            <p>Você pode contribuir de diversas formas: tornando-se um voluntário, fazendo doações ou adotando um dos nossos cães resgatados.</p>
-            <p> Acesse a página de cadastro para voluntários abaixo ou entre em contato conosco para mais informações.</p>
-            <nav>
-            <ul>
-                <li><a href="cadastro.html">Cadastro de Voluntários</a></li>
-                <li><a href="index.html">Início - Fale Conosco!</a></li>
-            </ul>
-          </nav>
-        </section>
-        </main>
-        
-        <footer>
-        <p>&copy; 2025 Organização Dog Rescue. Todos os direitos reservados.</p>
-    </footer>
+    <div class="menu-mobile" id="menu-mobile">
+      <nav>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projeto.html">Projeto</a></li>
+          <li><a href="cadastro.html">Cadastro de Voluntários</a></li>
+          <li><a href="doacao.html">Doação</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="quem-somos">
+    <div class="textoquemsomos">
+      <h1>Quem Somos?</h1>
+      <p>Somos uma organização sem fins lucrativos dedicada ao resgate e cuidado de cães abandonados, com o objetivo final de achar novos lares para nossos amiguinhos.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="nosso-impacto">
+      <div class="textonossoimpacto">
+        <h2>Nosso Impacto</h2>
+        <p>Desde nossa fundação, já resgatamos mais de 500 cães e ajudamos centenas de famílias a encontrar seus novos companheiros.</p>
+        <p>Conheça alguns dos nossos amiguinhos:</p>
+      </div>
+    </section>
+
+    <section class="slider">
+      <div class="slides">
+        <input type="radio" name="radio-btn" id="radio1">
+        <input type="radio" name="radio-btn" id="radio2">
+        <input type="radio" name="radio-btn" id="radio3">
+        <input type="radio" name="radio-btn" id="radio4">
+        <input type="radio" name="radio-btn" id="radio5">
+
+        <div class="slide first"><img src="imagens/Nosso-Impacto/Bruno.png" alt="Bruno"></div>
+        <div class="slide"><img src="imagens/Nosso-Impacto/Letícia.png" alt="Letícia"></div>
+        <div class="slide"><img src="imagens/Nosso-Impacto/Minguado.png" alt="Minguado"></div>
+        <div class="slide"><img src="imagens/Nosso-Impacto/Patinho.png" alt="Patinho"></div>
+        <div class="slide"><img src="imagens/Nosso-Impacto/Sherlock.png" alt="Sherlock"></div>
+      </div>
+    </section>
+
+    <section class="cadastrocomovoluntario">
+      <div class="textocadastrocomovoluntario">
+        <h2>Cadastre-se Como Voluntário!</h2>
+        <p>Acesse a página de cadastro para voluntários abaixo ou entre em contato conosco para mais informações.</p>
+        <a href="cadastro.html"><button>Cadastro de Voluntários</button></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="logo-rodape">
+      <img src="imagens/Logotipo.svg" alt="Logo" class="logorodape">
+      <div class="logorodape-txt">Organização Dog Rescue</div>
+    </div>
+    <img src="imagens/Ornamentos.png" alt="Ornamento" class="ornamentorodape">
+    <p>&copy; 2025 Organização Dog Rescue. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- JS unificado -->
+  <script src="script.js"></script>
+  
 </body>
 </html>
